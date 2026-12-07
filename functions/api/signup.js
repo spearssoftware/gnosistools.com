@@ -72,7 +72,7 @@ ${replacedNote}
 Include it in requests as the X-API-Key header. Your free tier includes 1,000 requests per day.
 
 Get started: https://gnosistools.com/getting-started/
-API reference: https://gnosistools.com/docs/
+Authentication: https://gnosistools.com/authentication/
 
 Save this key somewhere safe — it cannot be retrieved later.`;
 
